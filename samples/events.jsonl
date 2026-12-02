@@ -1,0 +1,5 @@
+{"event_id":"e1","transaction_id":"t1","event_time":"2026-01-15T14:00:00Z","merchant_id":"m1","currency":"USD","event_type":"PURCHASE","amount_cents":1250}
+{"event_id":"e1","transaction_id":"t1","event_time":"2026-01-15T14:00:00Z","merchant_id":"m1","currency":"USD","event_type":"PURCHASE","amount_cents":1250}
+{"event_id":"e2","transaction_id":"t1","event_time":"2026-01-15T15:00:00Z","merchant_id":"m1","currency":"USD","event_type":"REFUND","amount_cents":250}
+{"event_id":"e3","transaction_id":"t2","event_time":"2026-01-15T16:00:00Z","merchant_id":"m1","currency":"USD","event_type":"PURCHASE","amount_cents":800}
+{"event_id":"e4","transaction_id":"t3","event_time":"2026-01-15T16:01:00Z","merchant_id":"m1","currency":"USD","event_type":"PURCHASE","amount_cents":-100}
