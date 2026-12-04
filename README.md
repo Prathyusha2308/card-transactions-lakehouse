@@ -31,6 +31,10 @@ The five sample deliveries produce three Silver events and one quarantined paylo
 |---|---|---|---:|---:|---:|---:|---:|
 | 2026-01-15 | m1 | USD | 2 | 1 | $20.50 | $2.50 | $18.00 |
 
+![Gross sales $20.50, refunds $2.50, net sales $18.00](docs/sample-card-sales.png)
+
+Chart calculated from the synthetic event fixture and checked against the expected Gold row above.
+
 ## Read from Kafka
 
 With a reachable Kafka broker and a topic named `card-events`, publish each line of `samples/events.jsonl` as a separate message value. Then run:
